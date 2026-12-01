@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diyet Listesi Oluştur | Vitanora — Saadet Erkuş'la Sağlıklı Hayat</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/diet-builder.css" />
+  <link rel="stylesheet" href="../css/print.css" />
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Ana içeriğe geç</a>
+
+  <!-- Üst Menü / Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="logo-container" aria-label="Vitanora — Saadet Erkuş'la Sağlıklı Hayat Ana Sayfa">
+        <img src="../assets/vitanora_logo_web_transparent.png" alt="Vitanora Beslenme Danışmanlığı Logosu" class="logo"
+          width="96" height="64" />
+        <div class="brand-text">
+          <span class="brand-name">Vitanora</span>
+          <span class="brand-slogan">Saadet Erkuş'la Sağlıklı Hayat</span>
+        </div>
+      </a>
+
+      <button type="button" class="mobile-menu-toggle" aria-label="Menüyü aç veya kapat" aria-expanded="false"
+        aria-controls="primary-navigation" data-menu-toggle>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+
+      <nav id="primary-navigation" class="main-nav" aria-label="Ana gezinme menüsü" data-nav>
+        <ul class="nav-list">
+          <li>
+            <a href="../index.html" class="nav-link">Ana Sayfa</a>
+          </li>
+          <li>
+            <a href="diyet-olustur.html?tip=yetiskin" class="nav-link" data-nav-key="yetiskin">Yetişkin Diyeti</a>
+          </li>
+          <li>
+            <a href="diyet-olustur.html?tip=cocuk" class="nav-link" data-nav-key="cocuk">Çocuk Diyeti</a>
+          </li>
+          <li>
+            <a href="diyet-olustur.html?gorunum=listeler" class="nav-link" data-nav-key="listeler">Diyet Listeleri</a>
+          </li>
+          <li>
+            <a href="danisan-arsivi.html" class="nav-link">Danışan Arşivi</a>
+          </li>
+          <li>
+            <button type="button" class="nav-link nav-link--cta" data-open-client-modal>
+              Danışanlar
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Yetişkin ve Diyet Listeleri Görünümleri İçin Korunan Yer Tutucu -->
+    <section class="placeholder-section" data-placeholder-view>
+      <div class="container">
+        <div class="placeholder-card">
+          <span class="hero-badge" data-builder-badge>Modüler Altyapı — 2. Aşama İçin Hazır</span>
+          <h1 class="hero-title" data-builder-title>Diyet Listesi Oluşturma Alanı</h1>
+          <p class="hero-description" data-builder-desc>
+            Bu sayfa bir sonraki geliştirme aşamasında danışan bilgileri ve günlük öğün planı modüllerinin
+            yerleştirilmesi için hazırlanmıştır.
+          </p>
+
+          <ul class="placeholder-list" aria-label="Sonraki aşamada eklenecek modüller">
+            <li>• Danışan bilgileri (Yaş, cinsiyet, boy, kilo)</li>
+            <li>• Beslenme hedefi belirleme</li>
+            <li>• Kahvaltı, öğle, akşam ve ara öğünler</li>
+            <li>• Besin ve porsiyon düzenleme</li>
+            <li>• Diyet listesini görüntüleme ve düzenleme</li>
+            <li>• Yazdırma ve PDF dışa aktarma</li>
+          </ul>
+
+          <div class="hero-actions">
+            <a href="../index.html" class="btn btn-outline">Ana Sayfaya Dön</a>
+            <button type="button" class="btn btn-primary" data-open-client-modal>
+              Danışan Bilgisi Ekle
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Çocuk Beslenme Değerlendirme ve Diyet Planlayıcı (tip=cocuk) -->
+    <section class="child-builder-section" data-child-diet-app hidden>
+      <div class="container">
+        <div class="builder-header-card">
+          <span class="hero-badge">Çocuk Beslenmesi (3 - 18 Yaş)</span>
+          <h1 class="builder-title">Çocuk Diyet Listesi ve Değerlendirme</h1>
+          <p class="builder-subtitle">
+            Çocuğun antropometrik ölçümlerine göre BKİ, WHO durumu, ideal kilo ve IOM/DRI enerji gereksinimini
+            hesaplayın; hazır örnek listeleri düzenleyip yazdırın.
+          </p>
+        </div>
+
+        <div class="builder-tabs" role="tablist" aria-label="Çocuk diyet modülü sekmeleri">
+          <button type="button" class="builder-tab-btn is-active" role="tab" aria-selected="true"
+            data-child-tab="assessment">
+            Değerlendirme
+          </button>
+          <button type="button" class="builder-tab-btn" role="tab" aria-selected="false" data-child-tab="presets">
+            Çocuk Örnek Diyetler
+          </button>
+        </div>
+
+        <!-- SEKME 1: DEĞERLENDİRME -->
+        <div class="assessment-card" data-tab-panel="assessment">
+          <div class="assessment-grid">
+            <form class="assessment-inputs" novalidate data-assessment-form>
+              <div class="validation-summary" data-validation-summary aria-live="polite" hidden></div>
+
+              <div class="age-split-row">
+                <div class="form-group">
+                  <label for="child-age-years" class="form-label">Yaş (Yıl: 3 - 18) *</label>
+                  <input id="child-age-years" name="ageYears" type="number" min="3" max="18" class="form-control"
+                    placeholder="Örn. 8" aria-describedby="err-ageYears" required />
+                  <span class="form-error" id="err-ageYears" data-child-err="ageYears"></span>
+                </div>
+                <div class="form-group">
+                  <label for="child-age-months" class="form-label">Ay (0 - 11) *</label>
+                  <input id="child-age-months" name="ageMonths" type="number" min="0" max="11" class="form-control"
+                    placeholder="Örn. 0" aria-describedby="err-ageMonths" required />
+                  <span class="form-error" id="err-ageMonths" data-child-err="ageMonths"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="child-sex" class="form-label">Cinsiyet *</label>
+                  <select id="child-sex" name="sex" class="form-control" aria-describedby="err-sex" required>
+                    <option value="">Seçiniz...</option>
+                    <option value="female">Kız</option>
+                    <option value="male">Erkek</option>
+                  </select>
+                  <span class="form-error" id="err-sex" data-child-err="sex"></span>
+                </div>
+                <div class="form-group">
+                  <label for="child-activity" class="form-label">Aktivite Düzeyi *</label>
+                  <select id="child-activity" name="activity" class="form-control" aria-describedby="err-activity"
+                    required>
+                    <option value="">Seçiniz...</option>
+                    <option value="hareketsiz">Hareketsiz</option>
+                    <option value="az_aktif">Az Aktif</option>
+                    <option value="aktif">Aktif</option>
+                    <option value="cok_aktif">Çok Aktif</option>
+                  </select>
+                  <span class="form-error" id="err-activity" data-child-err="activity"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="child-height" class="form-label">Boy (cm: 40 - 250) *</label>
+                  <input id="child-height" name="heightCm" type="text" inputmode="decimal" class="form-control"
+                    placeholder="Örn. 128 veya 128,5" aria-describedby="err-heightCm" required />
+                  <span class="form-error" id="err-heightCm" data-child-err="heightCm"></span>
+                </div>
+                <div class="form-group">
+                  <label for="child-weight" class="form-label">Kilo (kg: 5 - 350) *</label>
+                  <input id="child-weight" name="weightKg" type="text" inputmode="decimal" class="form-control"
+                    placeholder="Örn. 26 veya 26,5" aria-describedby="err-weightKg" required />
+                  <span class="form-error" id="err-weightKg" data-child-err="weightKg"></span>
+                </div>
+              </div>
+
+              <div class="form-actions-row">
+                <button type="submit" class="btn btn-primary" data-calculate-btn>Hesapla</button>
+                <button type="button" class="btn btn-outline" data-clear-assessment-btn>Temizle</button>
+              </div>
+            </form>
+
+            <div class="assessment-results" aria-live="polite" data-results-panel>
+              <div class="stale-warning-banner" data-stale-warning hidden>
+                Bilgiler değişti, sonuçlar eski değerlere aittir. Yeniden hesaplayın.
+              </div>
+              <div class="stale-warning-banner" data-outlier-warning hidden>
+                Girilen boy ve kiloyu kontrol edin (uç değer şüphesi).
+              </div>
+
+              <div class="result-box">
+                <label for="out-bmi" class="result-box-label">BKİ (kg/m²)</label>
+                <input id="out-bmi" type="text" class="result-readonly-input" readonly
+                  value="Sonuçlar için bilgileri girip Hesapla'ya basın" />
+              </div>
+
+              <div class="result-box">
+                <label for="out-status" class="result-box-label">Durum (WHO Yaşa-Cinsiyete Göre)</label>
+                <input id="out-status" type="text" class="result-readonly-input" readonly
+                  value="Sonuçlar için bilgileri girip Hesapla'ya basın" />
+                <p class="result-subnote" data-zscore-note></p>
+              </div>
+
+              <div class="result-box">
+                <label for="out-ideal-weight" class="result-box-label">İdeal Kilo (Medyan BKİ)</label>
+                <input id="out-ideal-weight" type="text" class="result-readonly-input" readonly
+                  value="Sonuçlar için bilgileri girip Hesapla'ya basın" />
+                <p class="result-subnote" data-ideal-range-note></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="calorie-summary-bar" data-calorie-summary-bar>
+            <div class="calorie-input-group">
+              <label for="out-recommended-kcal" class="form-label">Önerilen Günlük Kalori (kcal —
+                Düzenlenebilir)</label>
+              <input id="out-recommended-kcal" type="number" min="600" max="4500" step="5" class="form-control"
+                placeholder="Sonuçlar için bilgileri girip Hesapla'ya basın" />
+              <p class="result-subnote" data-closest-plan-note></p>
+            </div>
+            <p class="calorie-formula-note" data-eer-formula-note>
+              Sonuçlar için bilgileri girip Hesapla'ya basın.
+            </p>
+          </div>
+        </div>
+
+        <!-- SEKME 2: ÇOCUK ÖRNEK DİYETLER -->
+        <div class="preset-toolbar" data-tab-panel="presets" hidden>
+          <p class="form-label">Örnek Kalori Planı Seçin (1200 - 2500 kcal)</p>
+          <div class="calorie-pill-grid" data-preset-pills></div>
+        </div>
+
+        <!-- ORTAK DÜZENLENEBİLİR & YAZDIRILABİLİR DİYET LİSTESİ -->
+        <div class="assessment-empty-hint" data-diet-empty-hint>
+          Sonuçlar için bilgileri girip Hesapla'ya basın.
+        </div>
+
+        <div class="diet-editor-card" data-diet-editor-card hidden>
+          <!-- Yazdırma Başlığı -->
+          <div class="print-header-block">
+            <div class="print-brand">
+              <img src="../assets/vitanora_logo_web_transparent.png" alt="Vitanora Logosu" />
+              <div>
+                <strong>Diyetisyen Saadet Erkuş</strong>
+                <div data-print-client-name></div>
+              </div>
+            </div>
+            <div class="print-meta">
+              <div>Tarih: <span data-print-date></span></div>
+              <div>Toplam Enerji: <strong data-print-total-kcal>0 kcal</strong></div>
+            </div>
+          </div>
+
+          <div class="editor-topbar">
+            <div class="live-kcal-stats" aria-live="polite">
+              <span class="kcal-chip kcal-chip--highlight">Hesaplanan: <strong data-live-total-kcal>0
+                  kcal</strong></span>
+              <span class="kcal-chip">Hedef: <strong data-live-target-kcal>1500 kcal</strong></span>
+              <span class="kcal-chip">Fark: <strong data-live-diff-kcal>0 kcal</strong></span>
+            </div>
+            <div class="editor-actions">
+              <button type="button" class="btn btn-outline btn-sm" data-reset-preset>Varsayılana Dön</button>
+              <button type="button" class="btn btn-primary btn-sm" data-print-diet>Yazdır</button>
+            </div>
+          </div>
+
+          <div class="meals-container" data-meals-container></div>
+
+          <div class="save-to-client-bar">
+            <div class="form-group">
+              <label for="print-client-name-input" class="form-label">Yazdırma İçin Danışan Adı (İsteğe Bağlı)</label>
+              <input id="print-client-name-input" type="text" class="form-control" placeholder="Örn. Zeynep Kaya"
+                data-print-client-input />
+            </div>
+
+            <div class="form-group">
+              <label for="save-client-select" class="form-label">Aktif Danışana Kaydet</label>
+              <select id="save-client-select" class="form-control" data-save-client-select>
+                <option value="">Danışan seçiniz...</option>
+              </select>
+            </div>
+
+            <button type="button" class="btn btn-primary" data-save-to-client-btn>Danışana Kaydet</button>
+          </div>
+
+          <p class="print-footer-note">
+            Bu liste kişiye özel değerlendirme için taslaktır, diyetisyen onayı ile uygulanır.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Danışan Bilgileri Modalı -->
+  <div id="client-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="client-modal-title"
+    aria-hidden="true" data-client-modal>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <h2 id="client-modal-title" class="modal-title">Danışan Bilgileri</h2>
+          <p class="modal-subtitle">
+            Yeni danışan kaydı oluşturun; bilgiler diyet listesi hazırlama sürecinde kullanılmak üzere saklanır.
+          </p>
+        </div>
+        <button type="button" class="modal-close-btn" aria-label="Pencereyi kapat" data-close-client-modal>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <form id="client-form" class="modal-form" novalidate data-client-form>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="client-first-name" class="form-label">
+              İsim <span class="required-mark" aria-hidden="true">*</span>
+            </label>
+            <input id="client-first-name" name="firstName" type="text" class="form-control" placeholder="Örn. Ayşe"
+              required />
+            <span class="form-error" data-error-for="firstName"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="client-last-name" class="form-label">
+              Soyisim <span class="required-mark" aria-hidden="true">*</span>
+            </label>
+            <input id="client-last-name" name="lastName" type="text" class="form-control" placeholder="Örn. Yılmaz"
+              required />
+            <span class="form-error" data-error-for="lastName"></span>
+          </div>
+        </div>
+
+        <div class="form-row form-row--three">
+          <div class="form-group">
+            <label for="client-age" class="form-label">
+              Yaş <span class="required-mark" aria-hidden="true">*</span>
+            </label>
+            <input id="client-age" name="age" type="number" min="1" max="120" class="form-control" placeholder="Örn. 32"
+              required />
+            <span class="form-error" data-error-for="age"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="client-height" class="form-label">
+              Boy (cm) <span class="required-mark" aria-hidden="true">*</span>
+            </label>
+            <input id="client-height" name="height" type="number" min="40" max="250" class="form-control"
+              placeholder="Örn. 168" required />
+            <span class="form-error" data-error-for="height"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="client-weight" class="form-label">
+              Kilo (kg) <span class="required-mark" aria-hidden="true">*</span>
+            </label>
+            <input id="client-weight" name="weight" type="number" min="5" max="350" step="0.1" class="form-control"
+              placeholder="Örn. 74.5" required />
+            <span class="form-error" data-error-for="weight"></span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="client-diet-type" class="form-label">
+            Diyet Türü <span class="required-mark" aria-hidden="true">*</span>
+          </label>
+          <select id="client-diet-type" name="dietType" class="form-control" required>
+            <option value="">Diyet türü seçiniz...</option>
+            <option value="yetiskin-kilo-verme">Yetişkin — Kilo Verme</option>
+            <option value="yetiskin-saglikli-beslenme">Yetişkin — Sağlıklı ve Dengeli Beslenme</option>
+            <option value="yetiskin-kilo-alma">Yetişkin — Kilo Alma / Kas Kütlesi</option>
+            <option value="cocuk-buyume-gelisim">Çocuk — Büyüme ve Gelişim</option>
+            <option value="cocuk-saglikli-beslenme">Çocuk — Sağlıklı Beslenme Alışkanlığı</option>
+            <option value="ozel-beslenme">Özel Beslenme Programı</option>
+          </select>
+          <span class="form-error" data-error-for="dietType"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="client-diet-content" class="form-label">
+            Diyet İçeriği <span class="required-mark" aria-hidden="true">*</span>
+          </label>
+          <textarea id="client-diet-content" name="dietContent" class="form-control"
+            placeholder="Kahvaltı, öğle, akşam, ara öğünler, alerji veya özel beslenme notlarını yazınız..."
+            required></textarea>
+          <span class="form-error" data-error-for="dietContent"></span>
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn-outline" data-close-client-modal>Vazgeç</button>
+          <button type="submit" class="btn btn-primary">Danışanı Kaydet</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast-notification" role="status" aria-live="polite" data-toast>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="20 6 9 17 4 12" />
+    </svg>
+    <span data-toast-message>Danışan bilgileri başarıyla kaydedildi.</span>
+  </div>
+
+  <!-- Zenginleştirilmiş Alt Bilgi / Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="../index.html" class="logo-container"
+            aria-label="Vitanora — Saadet Erkuş'la Sağlıklı Hayat Ana Sayfa">
+            <img src="../assets/vitanora_logo_web_transparent.png" alt="Vitanora Beslenme Danışmanlığı Logosu"
+              class="logo" width="96" height="64" />
+            <div class="brand-text">
+              <span class="brand-name">Vitanora</span>
+              <span class="brand-slogan">Saadet Erkuş'la Sağlıklı Hayat</span>
+            </div>
+          </a>
+          <p class="footer-brand-desc">
+            Yetişkinler ve çocuklar için bilimsel temelli, kişiye özel ve sürdürülebilir beslenme planları sunan
+            profesyonel diyetisyen platformu.
+          </p>
+          <div class="footer-social-list" aria-label="Sosyal medya bağlantıları">
+            <a href="#instagram-placeholder" class="footer-social-link" aria-label="Instagram (Düzenlenebilir alan)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
+            </a>
+            <a href="#facebook-placeholder" class="footer-social-link" aria-label="Facebook (Düzenlenebilir alan)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+              </svg>
+            </a>
+            <a href="#linkedin-placeholder" class="footer-social-link" aria-label="LinkedIn (Düzenlenebilir alan)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="footer-col-title">Hızlı Bağlantılar</h2>
+          <ul class="footer-links">
+            <li><a href="../index.html" class="footer-link">Ana Sayfa</a></li>
+            <li><a href="danisan-arsivi.html" class="footer-link">Danışan Arşivi</a></li>
+            <li><a href="diyet-olustur.html?gorunum=listeler" class="footer-link">Diyet Listeleri</a></li>
+            <li><button type="button" class="footer-link" data-open-client-modal>Danışanlar</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-col-title">Diyet Programları</h2>
+          <ul class="footer-links">
+            <li><a href="diyet-olustur.html?tip=yetiskin" class="footer-link">Yetişkin Diyet Listesi</a></li>
+            <li><a href="diyet-olustur.html?tip=cocuk" class="footer-link">Çocuk Diyet Listesi</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-col-title">İletişim</h2>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              <span>E-posta adresi eklenecek</span>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              <span>Telefon numarası eklenecek</span>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <span>Klinik adresi eklenecek</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> <strong>Vitanora</strong> • Saadet Erkuş'la Sağlıklı Hayat. Tüm hakları
+          saklıdır.</span>
+        <div class="footer-legal">
+          <a href="#gizlilik-politikasi">Gizlilik Politikası</a>
+          <a href="#kullanim-kosullari">Kullanım Koşulları</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+  <script src="../js/supabase-config.js" defer></script>
+  <script src="../js/storage.js" defer></script>
+  <script src="../js/main.js" defer></script>
+  <script src="../js/child-diet-data.js" defer></script>
+  <script src="../js/child-diet.js" defer></script>
+</body>
+
+</html>

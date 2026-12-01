@@ -1,0 +1,135 @@
+/* ==========================================================================
+   Vitanora - Yazdırma Stilleri (A4 Tek Sayfa Diyet Listesi Çıktısı)
+   ========================================================================== */
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+
+  body {
+    background: var(--color-bg-white);
+    color: var(--color-text-main);
+    font-size: 10pt;
+    line-height: 1.35;
+  }
+
+  /* Menüler, düğmeler, formlar ve sekmeler yazdırmada gizlenir */
+  .site-header,
+  .site-footer,
+  .skip-link,
+  .builder-header-card,
+  .builder-tabs,
+  .assessment-card,
+  .preset-toolbar,
+  .editor-topbar,
+  .save-to-client-bar,
+  .meal-add-btn,
+  .meal-remove-btn,
+  .modal-overlay,
+  .toast-notification {
+    display: none !important;
+  }
+
+  .container {
+    max-width: 100%;
+    padding: 0;
+  }
+
+  .child-builder-section {
+    padding: 0;
+  }
+
+  .diet-editor-card {
+    border: none;
+    box-shadow: none;
+    padding: 0;
+  }
+
+  /* Yazdırma Başlığı */
+  .print-header-block {
+    display: flex !important;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 2px solid var(--color-primary);
+    padding-bottom: var(--space-3);
+    margin-bottom: var(--space-4);
+  }
+
+  .print-brand {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+  }
+
+  .print-brand img {
+    height: 44px;
+    width: auto;
+    object-fit: contain;
+  }
+
+  .print-meta {
+    text-align: right;
+    font-size: 9pt;
+  }
+
+  /* Form kontrollerini gizle, düz metni göster */
+  .meal-item-row select,
+  .meal-item-row input {
+    display: none !important;
+  }
+
+  .print-only-text {
+    display: inline !important;
+    font-size: 9.5pt;
+  }
+
+  .meals-container {
+    gap: var(--space-2);
+  }
+
+  .meal-block {
+    padding: var(--space-2) var(--space-3);
+    background: var(--color-bg-white);
+    break-inside: avoid;
+  }
+
+  .meal-block-head {
+    margin-bottom: var(--space-1);
+  }
+
+  .meal-block-title {
+    font-size: 10.5pt;
+  }
+
+  .meal-rows {
+    gap: 2px;
+  }
+
+  .meal-item-row {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    border: none;
+    border-bottom: 1px dashed var(--color-border);
+    border-radius: 0;
+    padding: 2px 0;
+  }
+
+  .choking-warning {
+    width: 100%;
+    font-size: 8pt;
+    padding: 1px 4px;
+  }
+
+  .print-footer-note {
+    display: block !important;
+    margin-top: var(--space-4);
+    padding-top: var(--space-2);
+    border-top: 1px solid var(--color-border);
+    font-size: 8.5pt;
+    color: var(--color-text-muted);
+    text-align: center;
+  }
+}

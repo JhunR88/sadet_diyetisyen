@@ -1,0 +1,424 @@
+/* ==========================================================================
+   Vitanora - Çocuk Diyet Değerlendirme ve Planlayıcı Stilleri
+   Yalnızca variables.css token'larını kullanır (sabit renk içermez)
+   ========================================================================== */
+
+.child-builder-section {
+  padding-block: var(--space-8) var(--space-12);
+}
+
+.builder-header-card {
+  background: linear-gradient(135deg, var(--color-bg-white) 0%, var(--color-bg-sage-soft) 100%);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: var(--space-8);
+  box-shadow: var(--shadow-sm);
+  margin-bottom: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.builder-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.6rem, 2.8vw, var(--text-3xl));
+  font-weight: 700;
+  color: var(--color-text-main);
+}
+
+.builder-subtitle {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  max-width: 680px;
+}
+
+/* Sekme Çubuğu */
+.builder-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-6);
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: var(--space-3);
+}
+
+.builder-tab-btn {
+  padding: var(--space-3) var(--space-5);
+  border-radius: var(--radius-full);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  background-color: var(--color-bg-white);
+  border: 1px solid var(--color-border);
+  transition: background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.builder-tab-btn:hover {
+  background-color: var(--color-bg-sage-soft);
+  color: var(--color-primary);
+}
+
+.builder-tab-btn.is-active {
+  background-color: var(--color-primary);
+  color: var(--color-text-on-dark);
+  border-color: var(--color-primary);
+}
+
+/* Değerlendirme Izgarası: Sol Girdiler, Sağ Okunur Sonuçlar */
+.assessment-card {
+  background-color: var(--color-bg-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-sm);
+  margin-bottom: var(--space-6);
+}
+
+.assessment-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: var(--space-6);
+  align-items: start;
+}
+
+.assessment-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.age-split-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+}
+
+.assessment-results {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  background-color: var(--color-bg-cream);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+}
+
+.result-box {
+  background-color: var(--color-bg-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-3) var(--space-4);
+}
+
+.result-box-label {
+  display: block;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  margin-bottom: var(--space-1);
+}
+
+.result-readonly-input {
+  width: 100%;
+  border: none;
+  background: transparent;
+  font-family: var(--font-serif);
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--color-primary);
+  padding: 0;
+}
+
+.result-readonly-input:focus {
+  outline: none;
+}
+
+.result-subnote {
+  font-size: var(--text-xs);
+  color: var(--color-text-secondary);
+  margin-top: var(--space-1);
+}
+
+/* Önerilen Kalori Alt Bandı */
+.calorie-summary-bar {
+  margin-top: var(--space-5);
+  padding: var(--space-5);
+  background-color: var(--color-bg-sage-soft);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.calorie-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 240px;
+}
+
+.calorie-formula-note {
+  font-size: var(--text-xs);
+  color: var(--color-text-secondary);
+  max-width: 620px;
+  line-height: 1.5;
+}
+
+.age-warning-banner {
+  margin-top: var(--space-4);
+  padding: var(--space-3) var(--space-4);
+  background-color: var(--color-bg-peach-soft);
+  border: 1px solid var(--color-kids-accent);
+  border-radius: var(--radius-md);
+  color: var(--color-kids-accent);
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.form-actions-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  padding-top: var(--space-2);
+}
+
+.validation-summary {
+  padding: var(--space-3) var(--space-4);
+  background-color: var(--color-bg-peach-soft);
+  border: 1px solid var(--color-kids-accent);
+  border-radius: var(--radius-md);
+  color: var(--color-kids-accent);
+  font-size: var(--text-xs);
+  font-weight: 600;
+}
+
+.stale-warning-banner {
+  padding: var(--space-2) var(--space-3);
+  background-color: var(--color-bg-peach-soft);
+  border: 1px solid var(--color-kids-accent);
+  border-radius: var(--radius-sm);
+  color: var(--color-kids-accent);
+  font-size: var(--text-xs);
+  font-weight: 600;
+}
+
+.assessment-results.is-stale .result-box,
+.calorie-summary-bar.is-stale {
+  opacity: 0.55;
+  transition: opacity var(--transition-fast);
+}
+
+.assessment-empty-hint {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  text-align: center;
+  padding: var(--space-6) var(--space-4);
+  background-color: var(--color-bg-cream);
+  border: 1px dashed var(--color-border-strong);
+  border-radius: var(--radius-lg);
+}
+
+/* Örnek Diyetler Seçim Çubuğu */
+.preset-toolbar {
+  background-color: var(--color-bg-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: var(--space-5);
+  box-shadow: var(--shadow-xs);
+  margin-bottom: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.calorie-pill-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.calorie-pill-btn {
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-full);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  background-color: var(--color-bg-cream);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-secondary);
+  transition: background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.calorie-pill-btn:hover {
+  background-color: var(--color-bg-sage-soft);
+  color: var(--color-primary);
+}
+
+.calorie-pill-btn.is-active {
+  background-color: var(--color-primary);
+  color: var(--color-text-on-dark);
+  border-color: var(--color-primary);
+}
+
+/* Diyet Editörü */
+.diet-editor-card {
+  background-color: var(--color-bg-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-sm);
+}
+
+.editor-topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding-bottom: var(--space-4);
+  margin-bottom: var(--space-5);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.live-kcal-stats {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.kcal-chip {
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-md);
+  background-color: var(--color-bg-cream);
+  border: 1px solid var(--color-border);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--color-text-main);
+}
+
+.kcal-chip--highlight {
+  background-color: var(--color-bg-sage-soft);
+  border-color: var(--color-border-strong);
+  color: var(--color-primary);
+}
+
+.editor-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.meals-container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.meal-block {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-4) var(--space-5);
+  background-color: var(--color-bg-cream);
+}
+
+.meal-block-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+}
+
+.meal-block-title {
+  font-family: var(--font-serif);
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.meal-block-kcal {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  color: var(--color-text-muted);
+}
+
+.meal-rows {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.meal-item-row {
+  display: grid;
+  grid-template-columns: 1.5fr 0.7fr 0.8fr 1.2fr auto;
+  gap: var(--space-2);
+  align-items: center;
+  background-color: var(--color-bg-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-2) var(--space-3);
+}
+
+.meal-item-kcal {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  color: var(--color-primary);
+  text-align: right;
+  white-space: nowrap;
+}
+
+.choking-warning {
+  grid-column: 1 / -1;
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--color-kids-accent);
+  background-color: var(--color-bg-peach-soft);
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-sm);
+}
+
+.print-only-text {
+  display: none;
+}
+
+/* Yazdırma Öncesi Danışan Adı & Kayıt Alanı */
+.save-to-client-bar {
+  margin-top: var(--space-6);
+  padding: var(--space-5);
+  background-color: var(--color-bg-sage-soft);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-lg);
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: var(--space-4);
+  align-items: end;
+}
+
+.print-header-block,
+.print-footer-note {
+  display: none;
+}
+
+@media (max-width: 960px) {
+  .assessment-grid,
+  .save-to-client-bar {
+    grid-template-columns: 1fr;
+  }
+
+  .meal-item-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .age-split-row,
+  .meal-item-row {
+    grid-template-columns: 1fr;
+  }
+}

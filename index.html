@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Vitanora — Saadet Erkuş'la Sağlıklı Hayat. Yetişkinler ve çocuklar için kişiye özel, dengeli ve sürdürülebilir beslenme planları." />
+  <title>Vitanora | Saadet Erkuş'la Sağlıklı Hayat</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Lora -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Modüler Stil Dosyaları -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+</head>
+
+<body>
+  <a href="#main-content" class="skip-link">Ana içeriğe geç</a>
+
+  <!-- Üst Menü / Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- Transparent Logo & Marka Alanı -->
+      <a href="index.html" class="logo-container" aria-label="Vitanora — Saadet Erkuş'la Sağlıklı Hayat Ana Sayfa">
+        <img src="assets/vitanora_logo_web_transparent.png" alt="Vitanora Beslenme Danışmanlığı Logosu" class="logo"
+          width="96" height="64" />
+        <div class="brand-text">
+          <span class="brand-name">Vitanora</span>
+          <span class="brand-slogan">Saadet Erkuş'la Sağlıklı Hayat</span>
+        </div>
+      </a>
+
+      <!-- Mobil Menü Butonu -->
+      <button type="button" class="mobile-menu-toggle" aria-label="Menüyü aç veya kapat" aria-expanded="false"
+        aria-controls="primary-navigation" data-menu-toggle>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+
+      <!-- Ana Navigasyon -->
+      <nav id="primary-navigation" class="main-nav" aria-label="Ana gezinme menüsü" data-nav>
+        <ul class="nav-list">
+          <li>
+            <a href="index.html" class="nav-link is-active" aria-current="page">Ana Sayfa</a>
+          </li>
+          <li>
+            <a href="pages/diyet-olustur.html?tip=yetiskin" class="nav-link">Yetişkin Diyeti</a>
+          </li>
+          <li>
+            <a href="pages/diyet-olustur.html?tip=cocuk" class="nav-link">Çocuk Diyeti</a>
+          </li>
+          <li>
+            <a href="pages/diyet-olustur.html?gorunum=listeler" class="nav-link">Diyet Listeleri</a>
+          </li>
+          <li>
+            <a href="pages/danisan-arsivi.html" class="nav-link">Danışan Arşivi</a>
+          </li>
+          <li>
+            <button type="button" class="nav-link" data-auth-action hidden>Diyetisyen Girişi</button>
+          </li>
+          <li>
+            <button type="button" class="nav-link nav-link--cta" data-open-client-modal>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                <circle cx="8.5" cy="7" r="4" />
+                <line x1="20" y1="8" x2="20" y2="14" />
+                <line x1="23" y1="11" x2="17" y2="11" />
+              </svg>
+              Danışanlar
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Ana İçerik -->
+  <main id="main-content">
+    <!-- Hero / Tanıtım & Sağlıklı Yaşam Dönüşüm Bölümü -->
+    <section class="hero-section" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-card">
+          <!-- Hafif Yüzen Beslenme Elementleri -->
+          <div class="floating-ornament floating-ornament--top" aria-hidden="true">
+            <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+              <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+            </svg>
+          </div>
+          <div class="floating-ornament floating-ornament--bottom" aria-hidden="true">
+            <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M12 3v18" />
+              <path d="M3 12h18" />
+            </svg>
+          </div>
+
+          <div class="hero-content">
+            <span class="hero-badge">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+              Vitanora • Saadet Erkuş'la Sağlıklı Hayat
+            </span>
+            <h1 id="hero-title" class="hero-title">Sağlıklı Yaşam, Kişiye Özel Beslenme</h1>
+            <p class="hero-description">
+              Yetişkinler ve çocuklar için kişisel ihtiyaçlara uygun, dengeli ve sürdürülebilir beslenme planları
+              oluşturun.
+            </p>
+            <div class="hero-actions">
+              <a href="pages/diyet-olustur.html?tip=yetiskin" class="btn btn-primary">
+                Yetişkin Diyet Listesi Oluştur
+              </a>
+              <a href="pages/diyet-olustur.html?tip=cocuk" class="btn btn-outline">
+                Çocuk Diyet Listesi Oluştur
+              </a>
+              <button type="button" class="btn btn-outline" data-open-client-modal>
+                + Danışan Ekle
+              </button>
+            </div>
+          </div>
+
+          <!-- Sağlıklı Yaşam Dönüşüm Deneyimi -->
+          <div class="transformation-card tilt-card" aria-label="Sağlıklı yaşam ve dengeli beslenme dönüşüm görseli">
+            <div class="transformation-stage">
+              <img src="assets/woman-stage-1.jpg"
+                alt="Sağlıklı yaşam yolculuğunun başlangıcında, fazla kilolu fakat bakımlı ve özgüvenli yetişkin kadın"
+                class="stage-img stage-img--before" width="768" height="1024" decoding="async" />
+              <img src="assets/woman-stage-mid.jpg"
+                alt="Dengeli beslenme sürecinde aşamalı olarak incelen aynı yetişkin kadın"
+                class="stage-img stage-img--mid" width="768" height="1024" decoding="async" />
+              <img src="assets/woman-stage-2.jpg"
+                alt="Dengeli beslenme ile sağlıklı, fit ve enerjik görünümüne kavuşmuş aynı yetişkin kadın"
+                class="stage-img stage-img--after" width="768" height="1024" decoding="async" />
+              <div class="stage-light-sweep" aria-hidden="true"></div>
+              <div class="stage-progress-track" aria-hidden="true">
+                <div class="stage-progress-fill"></div>
+              </div>
+            </div>
+
+            <div class="transformation-copy">
+              <p class="transformation-slogan">Değişim, kendine iyi bakmakla başlar.</p>
+              <p class="transformation-subtext">
+                Kişiye özel beslenme planlarıyla daha sağlıklı ve dengeli bir yaşama adım at.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dashboard Özet & Danışan Yönetimi Kartları -->
+    <section class="dashboard-section" aria-labelledby="dashboard-title">
+      <div class="container">
+        <h2 id="dashboard-title" class="sr-only">Klinik Özet ve Danışan Yönetimi</h2>
+        <div class="stats-grid">
+          <article class="stat-card glass-surface tilt-card">
+            <div>
+              <p class="stat-label">Aktif Danışanlar</p>
+              <p class="stat-value" data-client-count>0</p>
+              <p class="stat-hint">Arşivlenmiş kayıtlar: <strong data-archived-count>0</strong> • <span data-sync-status
+                  class="status-badge status-badge--archived">Kontrol ediliyor</span>
+              </p>
+              <div style="display:flex; flex-wrap:wrap; gap:8px;">
+                <button type="button" class="btn btn-primary stat-action-btn" data-open-client-modal>
+                  + Danışan Ekle
+                </button>
+                <a href="pages/danisan-arsivi.html" class="btn btn-outline stat-action-btn">
+                  Danışan Arşivi
+                </a>
+              </div>
+            </div>
+            <div class="stat-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+            </div>
+          </article>
+
+          <article class="stat-card glass-surface tilt-card">
+            <div>
+              <p class="stat-label">Yetişkin Programları</p>
+              <p class="stat-value">Kişiye Özel</p>
+              <p class="stat-hint">Metabolizma, kilo yönetimi ve dengeli öğün planları.</p>
+              <a href="pages/diyet-olustur.html?tip=yetiskin" class="btn btn-outline stat-action-btn">
+                Plan Oluştur
+              </a>
+            </div>
+            <div class="stat-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <polyline points="14 2 14 8 20 8" />
+                <line x1="16" y1="13" x2="8" y2="13" />
+                <line x1="16" y1="17" x2="8" y2="17" />
+              </svg>
+            </div>
+          </article>
+
+          <article class="stat-card glass-surface tilt-card">
+            <div>
+              <p class="stat-label">Çocuk Beslenmesi</p>
+              <p class="stat-value">Gelişim Odaklı</p>
+              <p class="stat-hint">Okul çağı ve büyüme dönemine uygun sağlıklı listeler.</p>
+              <a href="pages/diyet-olustur.html?tip=cocuk" class="btn btn-outline stat-action-btn">
+                Plan Oluştur
+              </a>
+            </div>
+            <div class="stat-icon stat-icon--citrus" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2a5 5 0 0 1 5 5c0 3-5 8-5 8s-5-5-5-8a5 5 0 0 1 5-5z" />
+                <path d="M4.5 19.5a8.5 8.5 0 0 1 15 0" />
+              </svg>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Yetişkin ve Çocuk Kategori Kartları -->
+    <section class="categories-section" aria-labelledby="categories-title">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 id="categories-title" class="section-title">Diyet Listesi Kategorileri</h2>
+            <p class="section-subtitle">
+              Danışan grubunu seçerek kişiselleştirilmiş beslenme planı oluşturmaya başlayın.
+            </p>
+          </div>
+        </div>
+
+        <div class="category-grid">
+          <!-- Yetişkin Kartı -->
+          <article class="category-card category-card--adult tilt-card" aria-labelledby="adult-card-title">
+            <div class="category-card-top">
+              <div class="category-header-row">
+                <div class="category-icon" aria-hidden="true">
+                  <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="7" r="4" />
+                    <path d="M5.5 21a6.5 6.5 0 0 1 13 0" />
+                  </svg>
+                </div>
+                <span class="category-pill">Yetişkin Danışanlar</span>
+              </div>
+
+              <div>
+                <h3 id="adult-card-title" class="category-title">Yetişkin</h3>
+                <p class="category-desc">
+                  Yetişkin danışanların yaşam tarzı, metabolizma ve sağlık hedeflerine göre dengeli günlük beslenme
+                  programları hazırlayın.
+                </p>
+              </div>
+
+              <ul class="category-features">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                  Kişisel boy, kilo ve beslenme hedefi takibi
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                  Kahvaltı, öğle, akşam ve ara öğün planlaması
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                  Porsiyon düzenleme ve PDF / yazdırma çıktısı
+                </li>
+              </ul>
+            </div>
+
+            <div class="category-card-footer">
+              <a href="pages/diyet-olustur.html?tip=yetiskin" class="btn btn-primary">
+                Yetişkin Diyet Listesi Oluştur
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Çocuk Kartı -->
+          <article class="category-card category-card--kids tilt-card" aria-labelledby="kids-card-title">
+            <div class="category-card-top">
+              <div class="category-header-row">
+                <div class="category-icon" aria-hidden="true">
+                  <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="8" r="4" />
+                    <path d="M6 21v-2a6 6 0 0 1 12 0v2" />
+                    <path d="M9 8h.01" />
+                    <path d="M15 8h.01" />
+                  </svg>
+                </div>
+                <span class="category-pill">Çocuk &amp; Genç Danışanlar</span>
+              </div>
+
+              <div>
+                <h3 id="kids-card-title" class="category-title">Çocuk</h3>
+                <p class="category-desc">
+                  Büyüme ve gelişim dönemindeki çocuklar için yaşa uygun, renkli, sevilen ve besleyici öğün planları
+                  oluşturun.
+                </p>
+              </div>
+
+              <ul class="category-features">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                  Yaş ve gelişim dönemine özel porsiyon dengesi
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                  Okul ve ara öğün dostu pratik beslenme planı
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                  Aile ile kolay paylaşılabilir çıktı formatı
+                </li>
+              </ul>
+            </div>
+
+            <div class="category-card-footer">
+              <a href="pages/diyet-olustur.html?tip=cocuk" class="btn btn-kids">
+                Çocuk Diyet Listesi Oluştur
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12" />
+                  <polyline points="12 5 19 12 12 19" />
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Danışan Bilgileri Modalı -->
+  <div id="client-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="client-modal-title"
+    aria-hidden="true" data-client-modal>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <h2 id="client-modal-title" class="modal-title">Danışan Bilgileri</h2>
+          <p class="modal-subtitle">
+            Yeni danışan kaydı oluşturun; bilgiler diyet listesi hazırlama sürecinde kullanılmak üzere saklanır.
+          </p>
+        </div>
+        <button type="button" class="modal-close-btn" aria-label="Pencereyi kapat" data-close-client-modal>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <form id="client-form" class="modal-form" novalidate data-client-form>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="client-first-name" class="form-label">
+              İsim <span class="required-mark" aria-hidden="true">*</span>
+            </label>
+            <input id="client-first-name" name="firstName" type="text" class="form-control" placeholder="Örn. Ayşe"
+              required autocomplete="given-name" />
+            <span class="form-error" data-error-for="firstName"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="client-last-name" class="form-label">
+              Soyisim <span class="required-mark" aria-hidden="true">*</span>
+            </label>
+            <input id="client-last-name" name="lastName" type="text" class="form-control" placeholder="Örn. Yılmaz"
+              required autocomplete="family-name" />
+            <span class="form-error" data-error-for="lastName"></span>
+          </div>
+        </div>
+
+        <div class="form-row form-row--three">
+          <div class="form-group">
+            <label for="client-age" class="form-label">
+              Yaş <span class="required-mark" aria-hidden="true">*</span>
+            </label>
+            <input id="client-age" name="age" type="number" min="1" max="120" class="form-control" placeholder="Örn. 32"
+              required />
+            <span class="form-error" data-error-for="age"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="client-height" class="form-label">
+              Boy (cm) <span class="required-mark" aria-hidden="true">*</span>
+            </label>
+            <input id="client-height" name="height" type="number" min="40" max="250" class="form-control"
+              placeholder="Örn. 168" required />
+            <span class="form-error" data-error-for="height"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="client-weight" class="form-label">
+              Kilo (kg) <span class="required-mark" aria-hidden="true">*</span>
+            </label>
+            <input id="client-weight" name="weight" type="number" min="5" max="350" step="0.1" class="form-control"
+              placeholder="Örn. 74.5" required />
+            <span class="form-error" data-error-for="weight"></span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="client-diet-type" class="form-label">
+            Diyet Türü <span class="required-mark" aria-hidden="true">*</span>
+          </label>
+          <select id="client-diet-type" name="dietType" class="form-control" required>
+            <option value="">Diyet türü seçiniz...</option>
+            <option value="yetiskin-kilo-verme">Yetişkin — Kilo Verme</option>
+            <option value="yetiskin-saglikli-beslenme">Yetişkin — Sağlıklı ve Dengeli Beslenme</option>
+            <option value="yetiskin-kilo-alma">Yetişkin — Kilo Alma / Kas Kütlesi</option>
+            <option value="cocuk-buyume-gelisim">Çocuk — Büyüme ve Gelişim</option>
+            <option value="cocuk-saglikli-beslenme">Çocuk — Sağlıklı Beslenme Alışkanlığı</option>
+            <option value="ozel-beslenme">Özel Beslenme Programı</option>
+          </select>
+          <span class="form-error" data-error-for="dietType"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="client-diet-content" class="form-label">
+            Diyet İçeriği <span class="required-mark" aria-hidden="true">*</span>
+          </label>
+          <textarea id="client-diet-content" name="dietContent" class="form-control"
+            placeholder="Kahvaltı, öğle, akşam, ara öğünler, alerji veya özel beslenme notlarını yazınız..."
+            required></textarea>
+          <span class="form-error" data-error-for="dietContent"></span>
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn-outline" data-close-client-modal>Vazgeç</button>
+          <button type="submit" class="btn btn-primary">Danışanı Kaydet</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Site Geneli Diyetisyen Girişi Modalı (Supabase Auth) -->
+  <div id="auth-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title"
+    aria-hidden="true" data-auth-modal>
+    <div class="modal-dialog" style="max-width: 440px;">
+      <div class="modal-header">
+        <div>
+          <h2 id="auth-modal-title" class="modal-title">Diyetisyen Girişi</h2>
+          <p class="modal-subtitle">
+            Danışan verilerinize tüm bilgisayarlardan güvenle erişmek için hesabınızla giriş yapın.
+          </p>
+        </div>
+        <button type="button" class="modal-close-btn" aria-label="Pencereyi kapat" data-close-auth-modal>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <form class="modal-form" data-auth-form>
+        <div class="form-group">
+          <label for="auth-email" class="form-label">E-posta *</label>
+          <input id="auth-email" name="email" type="email" class="form-control" placeholder="saadet@vitanora.com"
+            required autocomplete="email" />
+        </div>
+        <div class="form-group">
+          <label for="auth-password" class="form-label">Şifre *</label>
+          <input id="auth-password" name="password" type="password" class="form-control" placeholder="••••••••" required
+            autocomplete="current-password" />
+          <span class="form-error" data-auth-error></span>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-outline" data-close-auth-modal>Vazgeç</button>
+          <button type="submit" class="btn btn-primary">Giriş Yap</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Başarılı İşlem Bildirimi -->
+  <div class="toast-notification" role="status" aria-live="polite" data-toast>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="20 6 9 17 4 12" />
+    </svg>
+    <span data-toast-message>Danışan bilgileri başarıyla kaydedildi.</span>
+  </div>
+
+  <!-- Zenginleştirilmiş Alt Bilgi / Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Kolon 1: Marka & Sosyal Medya -->
+        <div class="footer-brand-col">
+          <a href="index.html" class="logo-container" aria-label="Vitanora — Saadet Erkuş'la Sağlıklı Hayat Ana Sayfa">
+            <img src="assets/vitanora_logo_web_transparent.png" alt="Vitanora Beslenme Danışmanlığı Logosu" class="logo"
+              width="96" height="64" />
+            <div class="brand-text">
+              <span class="brand-name">Vitanora</span>
+              <span class="brand-slogan">Saadet Erkuş'la Sağlıklı Hayat</span>
+            </div>
+          </a>
+          <p class="footer-brand-desc">
+            Yetişkinler ve çocuklar için bilimsel temelli, kişiye özel ve sürdürülebilir beslenme planları sunan
+            profesyonel diyetisyen platformu.
+          </p>
+          <div class="footer-social-list" aria-label="Sosyal medya bağlantıları">
+            <a href="#instagram-placeholder" class="footer-social-link" aria-label="Instagram (Düzenlenebilir alan)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
+            </a>
+            <a href="#facebook-placeholder" class="footer-social-link" aria-label="Facebook (Düzenlenebilir alan)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+              </svg>
+            </a>
+            <a href="#linkedin-placeholder" class="footer-social-link" aria-label="LinkedIn (Düzenlenebilir alan)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Kolon 2: Hızlı Bağlantılar -->
+        <div>
+          <h2 class="footer-col-title">Hızlı Bağlantılar</h2>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">Ana Sayfa</a></li>
+            <li><a href="pages/danisan-arsivi.html" class="footer-link">Danışan Arşivi</a></li>
+            <li><a href="pages/diyet-olustur.html?gorunum=listeler" class="footer-link">Diyet Listeleri</a></li>
+            <li><button type="button" class="footer-link" data-open-client-modal>Danışanlar</button></li>
+          </ul>
+        </div>
+
+        <!-- Kolon 3: Diyet Programları -->
+        <div>
+          <h2 class="footer-col-title">Diyet Programları</h2>
+          <ul class="footer-links">
+            <li><a href="pages/diyet-olustur.html?tip=yetiskin" class="footer-link">Yetişkin Diyet Listesi</a></li>
+            <li><a href="pages/diyet-olustur.html?tip=cocuk" class="footer-link">Çocuk Diyet Listesi</a></li>
+          </ul>
+        </div>
+
+        <!-- Kolon 4: İletişim Bilgileri (Düzenlenebilir Placeholder) -->
+        <div>
+          <h2 class="footer-col-title">İletişim</h2>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              <span>E-posta adresi eklenecek</span>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              <span>Telefon numarası eklenecek</span>
+            </li>
+            <li class="footer-contact-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <span>Klinik adresi eklenecek</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> <strong>Vitanora</strong> • Saadet Erkuş'la Sağlıklı Hayat. Tüm hakları
+          saklıdır.</span>
+        <div class="footer-legal">
+          <a href="#gizlilik-politikasi">Gizlilik Politikası</a>
+          <a href="#kullanim-kosullari">Kullanım Koşulları</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+  <script src="js/supabase-config.js" defer></script>
+  <script src="js/storage.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+
+</html>
